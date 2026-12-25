@@ -1,0 +1,32 @@
+{
+  "download_docx_as_markdown": {
+    "message": "下载为 Markdown"
+  },
+  "copy_docx_as_markdown": {
+    "message": "复制为 Markdown"
+  },
+  "view_docx_as_markdown": {
+    "message": "查看为 Markdown"
+  },
+  "export_docx_as_html": {
+    "message": "导出为单文件 HTML"
+  },
+  "export_docx_as_pdf": {
+    "message": "导出为矢量 PDF"
+  },
+  "export_sheet_or_bitable": {
+    "message": "导出电子表格 / 多维表格"
+  },
+  "save_to_feishu": {
+    "message": "一键转存到我的飞书空间"
+  },
+  "clip_webpage_as_markdown": {
+    "message": "剪藏当前网页为 Markdown"
+  },
+  "open_sidepanel": {
+    "message": "打开 Edge 侧边栏工作台"
+  },
+  "help_and_feedback": {
+    "message": "帮助和反馈"
+  }
+}

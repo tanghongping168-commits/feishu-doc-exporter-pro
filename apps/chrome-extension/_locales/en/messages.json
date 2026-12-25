@@ -1,0 +1,32 @@
+{
+  "download_docx_as_markdown": {
+    "message": "Download as Markdown"
+  },
+  "copy_docx_as_markdown": {
+    "message": "Copy as Markdown"
+  },
+  "view_docx_as_markdown": {
+    "message": "View as Markdown"
+  },
+  "export_docx_as_html": {
+    "message": "Export as Standalone HTML"
+  },
+  "export_docx_as_pdf": {
+    "message": "Export as Vector PDF"
+  },
+  "export_sheet_or_bitable": {
+    "message": "Export Sheet / Bitable"
+  },
+  "save_to_feishu": {
+    "message": "Save to My Feishu Space"
+  },
+  "clip_webpage_as_markdown": {
+    "message": "Clip Webpage as Markdown"
+  },
+  "open_sidepanel": {
+    "message": "Open Edge Side Panel"
+  },
+  "help_and_feedback": {
+    "message": "Help and Feedback"
+  }
+}
